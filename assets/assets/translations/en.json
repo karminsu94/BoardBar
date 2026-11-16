@@ -450,5 +450,9 @@
   "还没有终局计分剧本的成绩": "No final-scoring results yet",
   "市场游玩等值（8¥/人/H）": "Market play value (¥8/person/hr)",
   "已导出 {p} 个玩家、{s} 个剧本、{g} 局对局、{l} 条关联": "Exported {p} players, {s} scripts, {g} games, {l} links",
-  "换印象布局": "Shuffle Stickers"
+  "换印象布局": "Shuffle Stickers",
+  "没有想要的印象，在下方添加一条吧": "No preset fits? Add your own below",
+  "先写点内容再添加吧": "Write something before adding",
+  "这条印象已经加过了": "That impression was already added",
+  "印象添加成功": "Impression added"
 }
