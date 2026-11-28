@@ -506,6 +506,7 @@
   "通常都在周几聚会": "Usual game day",
   "最常开桌的月份": "Busiest month",
   "最常开桌的月份 · {month}": "Busiest month · {month}",
+  "平均时长 {n} 小时": "Average {n} hours per play day",
   "对局日历": "Game Calendar",
   "全年共有 {n} 天与桌游伙伴一起走过": "Spent {n} days together with board game friends this year",
   "通常都在 {weekday} 聚会": "Usually gather on {weekday}",
