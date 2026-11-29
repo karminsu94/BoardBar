@@ -35,6 +35,8 @@
   "所见即所得": "What you see is what you get",
   "请输入名称": "Please enter a name",
   "副计分器B": "Sub-counter B",
+  "副计A": "Sub A",
+  "副计B": "Sub B",
   "暂无对局记录": "No game records yet",
   "选择玩家": "Select Player",
   "选择特殊胜利": "Select Special Win",
@@ -512,5 +514,16 @@
   "通常都在 {weekday} 聚会": "Usually gather on {weekday}",
   "全年沉浸最久": "Most Immersive of the Year",
   "暂无胜者": "No winners yet",
-  "暂无数据": "No data yet"
+  "暂无数据": "No data yet",
+  "编辑对局记录": "Edit Game Record",
+  "开始时间": "Start Time",
+  "用时": "Duration",
+  "小时": "hr",
+  "分钟": "min",
+  "结束时间": "End Time",
+  "参与玩家（终局分数）": "Players (Final Score)",
+  "从名册选择玩家": "Select Player from Roster",
+  "该玩家已被对方选择": "This player is already selected by the opponent",
+  "更换玩家": "Change Player",
+  "点击更换玩家": "Tap to change player"
 }
