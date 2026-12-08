@@ -557,5 +557,11 @@
   "选择要@的玩家": "Select a player to mention",
   "本局暂无可@的玩家": "No players to mention in this game",
   "本局得分": "Game Score",
-  "总分": "Total"
+  "总分": "Total",
+  "保存图片": "Save image",
+  "编辑备注": "Edit caption",
+  "删除照片": "Delete photo",
+  "确定删除这张照片吗？": "Delete this photo?",
+  "高光时刻": "Highlight moments",
+  "继续加载更多": "Load more"
 }
