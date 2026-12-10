@@ -208,6 +208,7 @@
   "{name} 刷新个人纪录：{score} 分": "{name} set a new personal best: {score} points",
   "拍下打破记录的瞬间！": "Capture the record-breaking moment!",
   "保存长截图": "Save Long Screenshot",
+  "生成中…": "Generating…",
   "暂无评语": "No remarks yet~",
   "暂无照片": "No photos yet~",
   "暂无记录": "No records today",
@@ -563,5 +564,13 @@
   "删除照片": "Delete photo",
   "确定删除这张照片吗？": "Delete this photo?",
   "高光时刻": "Highlight moments",
-  "继续加载更多": "Load more"
+  "继续加载更多": "Load more",
+  "今天想玩点什么？": "What shall we play today?",
+  "多人一起计分": "Party scoreboard",
+  "双人正面 battle": "Head-to-head battle",
+  "中文": "Chinese",
+  "外观主题": "Appearance",
+  "明亮模式": "Light mode",
+  "暗色模式": "Dark mode",
+  "当前外观": "Current look"
 }
