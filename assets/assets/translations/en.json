@@ -1227,5 +1227,13 @@
   "{n}冠": "{n} crowns",
   "年": "",
   "张": "",
-  "回本标准": "Fill in to track payback by cost per person-hour: 8  CNY "
+  "回本标准": "Fill in to track payback by cost per person-hour: 8  CNY ",
+  "旋转": "Rotate",
+  "快速切换": "Quick Swap",
+  "位置切换": "Swap sides",
+  "人数差异": "Vary by player count",
+  "勾选后每一项目标分数都可以按参与人数分别设置达标分": "When checked, every condition's target score can be set separately for each player count",
+  "按人数目标分": "Target by player count",
+  "共 {n} 档人数": "{n} player-count tiers",
+  "减少人数": "Remove tier"
 }
