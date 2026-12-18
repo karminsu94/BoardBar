@@ -1235,5 +1235,14 @@
   "勾选后每一项目标分数都可以按参与人数分别设置达标分": "When checked, every condition's target score can be set separately for each player count",
   "按人数目标分": "Target by player count",
   "共 {n} 档人数": "{n} player-count tiers",
-  "减少人数": "Remove tier"
+  "减少人数": "Remove tier",
+  "冠军": "Champion",
+  "并列冠军": "Tie for first",
+  "准备揭晓...": "Get ready...",
+  "最终回合": "Final round",
+  "第 {n} 回合": "Round {n}",
+  "删除剧本": "Delete script",
+  "删除后剧本在所有页面隐藏，历史记录的封面等数据不受影响": "After deletion the script is hidden everywhere; saved history and covers are kept",
+  "对调": "Swap",
+  "已选": "Selected"
 }
