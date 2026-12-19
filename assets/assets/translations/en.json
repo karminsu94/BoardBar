@@ -1244,5 +1244,15 @@
   "删除剧本": "Delete script",
   "删除后剧本在所有页面隐藏，历史记录的封面等数据不受影响": "After deletion the script is hidden everywhere; saved history and covers are kept",
   "对调": "Swap",
-  "已选": "Selected"
+  "已选": "Selected",
+  "选择角色": "Choose role",
+  "不设置角色": "No role",
+  "角色设置": "Role settings",
+  "启用角色": "Enable roles",
+  "可选角色（{n}）": "Available roles ({n})",
+  "添加角色": "Add role",
+  "还没有角色，点击上方添加": "No roles yet, tap Add above",
+  "上传头像": "Upload avatar",
+  "角色名字": "Role name",
+  "角色": "Role"
 }
