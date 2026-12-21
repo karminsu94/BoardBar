@@ -1254,5 +1254,9 @@
   "还没有角色，点击上方添加": "No roles yet, tap Add above",
   "上传头像": "Upload avatar",
   "角色名字": "Role name",
-  "角色": "Role"
+  "角色": "Role",
+  "角色设置说明": "When enabled, pick a role for each player on the Basic / Duel card. Roles with an avatar show the avatar; others show a themed name tag.",
+  "本局角色": "Role this game",
+  "点击补录角色": "Tap to add a role",
+  "删除后不可恢复": "This cannot be undone"
 }
