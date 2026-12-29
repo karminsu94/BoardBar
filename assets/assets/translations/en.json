@@ -1194,6 +1194,7 @@
   "中规中矩，来过就好": "Just okay, been there",
   "这辈子不会再开": "Never playing again",
   "这一年桌上开过的局、翻过的车、遇过的神作。\n从「夯」到「拉」，排一排心里的座次。": "Every game played, every crash, every masterpiece this year.\nFrom top to bottom — rank what's in your heart.",
+  "一整年的骰声、笑声与复盘，都收在这一页。\n翻下去，看看这一年你坐过多少回桌边。": "All the dice rolls, laughter and stories from this year live on this page.\nScroll on to see how often you gathered around the table.",
   "好局不怕晚，": "Good games are never too late,",
   "今年的遗憾，": "This year's regrets,",
   "明年接着开。": "see you next year.",
@@ -1267,5 +1268,12 @@
   "跳过": "Skip",
   "编辑照片": "Edit Photo",
   "完成": "Done",
-  "拖动四角自由裁切": "Drag the corners to crop, tap Rotate to turn"
+  "拖动四角自由裁切": "Drag the corners to crop, tap Rotate to turn",
+  "撤回": "Undo",
+  "左滑撤回上一条计分": "Swipe left to undo the last score",
+  "点击卡片加1分": "Tap to add +1",
+  "轻点这张卡片，给玩家加 1 分": "Tap this card to give the player +1 point",
+  "下滑减1分": "Swipe down for -1",
+  "在卡片上向下滑动，减 1 分": "Swipe down on the card to subtract 1 point",
+  "跳过引导": "Skip"
 }
